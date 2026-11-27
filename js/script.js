@@ -31,8 +31,7 @@
     }
 
     if (esqueceuSenha) {
-        esqueceuSenha.addEventListener("click", (event) => {
-            event.preventDefault();
+        esqueceuSenha.addEventListener("click", () => {
             mostrarFeedback("Recuperação de senha não está incluída nesta demonstração.");
         });
     }

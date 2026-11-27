@@ -6,6 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
       content="Página de login moderna com efeito glassmorphism, desenvolvida com HTML e CSS puro.">
+    <meta name="theme-color" content="#110e27">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,600&display=swap"
+      rel="stylesheet">
     <title>Página de Login</title>
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" type="image/x-icon" href="/imagens/favicon.ico">
@@ -15,16 +21,16 @@
     <form id="form-login">
         <h1>Login</h1>
         <label for="Email">Email</label>
-        <input type="email" id="Email" autocomplete="email" placeholder="Digite seu Email" required>
+        <input type="email" id="Email" autocomplete="email" spellcheck="false" placeholder="Digite seu email…" required>
         <label for="Senha">Senha</label>
-        <input type="password" id="Senha" autocomplete="current-password" placeholder="Digite sua Senha" required>
+        <input type="password" id="Senha" autocomplete="current-password" placeholder="Digite sua senha…" required>
 
         <div class="container">
             <div class="lembrar">
                 <input type="checkbox" id="lembrar-de-mim">
                 <label for="lembrar-de-mim">Lembrar de mim</label>
             </div>
-            <a href="#" class="esqueceu-senha">Esqueceu a senha?</a>
+            <button type="button" class="esqueceu-senha">Esqueceu a senha?</button>
         </div>
         <button type="submit">Entrar</button>
         <p class="form-feedback" role="status"></p>

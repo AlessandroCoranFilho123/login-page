@@ -16,10 +16,11 @@ body {
     /* 16px */
     line-height: 1.5;
     background-color: #110e27;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'DM Sans', Arial, sans-serif;
     min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
-    padding: 2rem 1rem;
+    padding: 2rem 1.2rem;
     /* evita que o formulário encoste nas bordas em telas baixas */
 }
 
@@ -31,13 +32,13 @@ form {
     width: 40rem;
     /* 400px */
     background-color: rgba(255, 255, 255, 0.13);
-    border-radius: 1rem;
-    /* 10px */
+    border-radius: 1.2rem;
+    /* 12px */
     backdrop-filter: blur(1rem);
     border: 0.2rem solid rgba(255, 255, 255, 0.1);
     box-shadow: 0 0 4rem rgba(8, 7, 16, 0.6);
-    padding: 5rem 3.5rem;
-    /* 50px 35px */
+    padding: 5rem 3.6rem;
+    /* 48px 36px */
 }
 
 form * {
@@ -64,8 +65,8 @@ form h1 {
 
 label {
     display: block;
-    margin-top: 3rem;
-    /* 30px */
+    margin-top: 3.2rem;
+    /* 32px */
     font-weight: 200;
 }
 
@@ -75,29 +76,29 @@ input {
     /* 50px */
     width: 100%;
     background-color: rgba(255, 255, 255, 0.07);
-    border-radius: 0.5rem;
-    /* 5px */
+    border-radius: 0.4rem;
+    /* 4px */
     padding: 0 1rem;
     /* 10px */
     margin-top: 0.8rem;
     /* 8px */
-    font-size: 1.4rem;
-    /* 14px */
+    font-size: 1.6rem;
+    /* 16px: evita zoom automático no iOS */
 }
 
 button {
     margin-top: 5rem;
-    /* 50px */
+    /* 48px */
     width: 100%;
     background-color: #ffffff;
     color: #07060f;
-    padding: 1.5rem 0;
-    /* 15px 0px */
+    padding: 1.6rem 0;
+    /* 16px 0px */
     font-size: 1.8rem;
     /* 18px */
     font-weight: 600;
-    border-radius: 0.5rem;
-    /* 5px */
+    border-radius: 0.4rem;
+    /* 4px */
     cursor: pointer;
     transition: background-color 0.3s ease;
 }
@@ -152,11 +153,16 @@ button:active {
 }
 
 .esqueceu-senha {
+    background: none;
+    padding: 0;
+    border: none;
+    font-family: inherit;
     font-size: 1.4rem;
     /* 14px */
     color: #ffffff;
     text-decoration: none;
     font-weight: 300;
+    cursor: pointer;
 }
 
 .esqueceu-senha:hover {
@@ -166,8 +172,8 @@ button:active {
 @media (max-width: 480px) {
     form {
         width: 90%;
-        padding: 4rem 2.5rem;
-        /* 40px 25px */
+        padding: 4rem 2.4rem;
+        /* 40px 24px */
         min-height: auto;
     }
 
@@ -190,4 +196,15 @@ button:active {
 
 .form-feedback.visivel {
     opacity: 1;
+}
+
+/* Movimento reduzido: desliga transições */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
 }
