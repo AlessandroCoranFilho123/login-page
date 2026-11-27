@@ -86,7 +86,7 @@ input {
     /* 16px: evita zoom automático no iOS */
 }
 
-button {
+button[type="submit"] {
     margin-top: 5rem;
     /* 48px */
     width: 100%;
@@ -103,11 +103,11 @@ button {
     transition: background-color 0.3s ease;
 }
 
-button:hover {
+button[type="submit"]:hover {
     background-color: #dadada;
 }
 
-button:active {
+button[type="submit"]:active {
     background-color: rgb(167, 167, 167);
 }
 
@@ -119,6 +119,8 @@ button:active {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 1.6rem;
+    /* 16px: vão mínimo entre os dois itens */
     margin-top: 2rem;
     /* 20px */
     width: 100%;
@@ -154,6 +156,8 @@ button:active {
 
 .esqueceu-senha {
     background: none;
+    margin: 0;
+    width: auto;
     padding: 0;
     border: none;
     font-family: inherit;
@@ -162,6 +166,7 @@ button:active {
     color: #ffffff;
     text-decoration: none;
     font-weight: 300;
+    white-space: nowrap;
     cursor: pointer;
 }
 
@@ -179,6 +184,16 @@ button:active {
 
     form h1 {
         font-size: 2.8rem;
+    }
+}
+
+/* Em telas estreitas os dois itens não cabem na mesma linha com folga */
+@media (max-width: 399px) {
+    .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.2rem;
+        /* 12px */
     }
 }
 
